@@ -1,0 +1,19 @@
+@RELATION usuarios_streamflix
+
+@ATTRIBUTE edad NUMERIC
+@ATTRIBUTE horas_sem NUMERIC
+@ATTRIBUTE calificacion_media NUMERIC
+@ATTRIBUTE pct_completado NUMERIC
+@ATTRIBUTE segmento {A,B,C,D}
+
+@DATA
+24,20,4.5,90,A
+32,10,3.2,60,B
+29,18,4.8,95,A
+40,8,3.9,70,C
+22,25,4.7,92,A
+35,12,3.8,75,B
+45,6,4.0,80,C
+28,15,4.5,90,A
+50,5,3.5,65,D
+19,22,4.9,98,A

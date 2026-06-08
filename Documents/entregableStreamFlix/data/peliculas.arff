@@ -1,0 +1,15 @@
+@RELATION peliculas_streamflix
+
+@ATTRIBUTE pelicula_id {MOV_001,MOV_002,MOV_003,MOV_004,MOV_005}
+@ATTRIBUTE genero {Accion,CienciaFiccion,Drama,Comedia,Documental}
+@ATTRIBUTE anio NUMERIC
+@ATTRIBUTE duracion NUMERIC
+@ATTRIBUTE calificacion NUMERIC
+@ATTRIBUTE recomendada {SI,NO}
+
+@DATA
+MOV_001,Accion,2010,148,8.8,SI
+MOV_002,CienciaFiccion,2014,169,8.6,SI
+MOV_003,Drama,2008,120,7.9,NO
+MOV_004,Comedia,2020,95,7.2,NO
+MOV_005,Documental,2022,110,8.1,SI
